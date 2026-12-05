@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "minVersion": "1.5.99",
+  "minVersion": "1.5.100",
   "message": "",
   "vpsSignaling": {
     "enabled": true,
@@ -9,9 +9,9 @@
   },
   "android": {
     "enabled": true,
-    "minVersion": "0.4.4",
+    "minVersion": "0.4.5",
     "message": "",
-    "downloadUrl": "https://github.com/cnorapp/cnorapp.github.io/releases/download/v0.4.4/CNor-0.4.4.apk"
+    "downloadUrl": "https://github.com/cnorapp/cnorapp.github.io/releases/download/v0.4.5/CNor-0.4.5.apk"
   },
   "announcements": [
     {
