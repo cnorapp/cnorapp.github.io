@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="287" height="30" viewBox="0 0 287 30" role="img" aria-label="DISCORD  RETRO COMMUNITY">
+<title>DISCORD  RETRO COMMUNITY</title>
+<clipPath id="r"><rect width="287" height="30" rx="6"/></clipPath>
+<g clip-path="url(#r)"><rect width="287" height="30" fill="#000"/><rect width="40" height="30" fill="#5865F2"/></g>
+<rect x=".5" y=".5" width="286" height="29" rx="5.5" fill="none" stroke="#5865F2" stroke-opacity=".55"/>
+<path transform="translate(10 5)" fill="#000" d="M2 2h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-4.5 3.5V15H2a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><circle cx="16" cy="13.5" r="1.3" fill="#000"/><circle cx="24" cy="13.5" r="1.3" fill="#000"/>
+<text x="53" y="19.5" fill="#fff" font-family="Verdana,'DejaVu Sans',Geneva,sans-serif" font-size="11" font-weight="700" textLength="221" lengthAdjust="spacingAndGlyphs">DISCORD  RETRO COMMUNITY</text>
+</svg>
