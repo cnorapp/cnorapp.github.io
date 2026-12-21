@@ -9,9 +9,9 @@
   },
   "android": {
     "enabled": true,
-    "minVersion": "0.4.5",
+    "minVersion": "0.4.6",
     "message": "",
-    "downloadUrl": "https://github.com/cnorapp/cnorapp.github.io/releases/download/v0.4.5/CNor-0.4.5.apk"
+    "downloadUrl": "https://github.com/cnorapp/cnorapp.github.io/releases/download/v0.4.6/CNor-0.4.6.apk"
   },
   "announcements": [
     {
