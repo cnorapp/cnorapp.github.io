@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "minVersion": "2.0.0",
+  "minVersion": "2.0.1",
   "message": "",
   "vpsSignaling": {
     "enabled": true,
