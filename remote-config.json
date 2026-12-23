@@ -1,5 +1,6 @@
 {
   "enabled": true,
+  "season": "christmas",
   "minVersion": "2.0.3",
   "message": "",
   "vpsSignaling": {
