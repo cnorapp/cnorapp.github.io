@@ -1,8 +1,8 @@
-version: 2.0.3
+version: 2.0.4
 files:
-  - url: https://github.com/cnorapp/cnorapp.github.io/releases/download/v2.0.3/Setup-2.0.3-x64.exe
-    sha512: WnYUfan+rumkDFcfxTrtxdnFgb0V/cXo44UF04vWjHd85b/pzEv46ZSEUd/HjOxKvC74v6FZw02RVMmrvx57Xw==
-    size: 24859798
-path: https://github.com/cnorapp/cnorapp.github.io/releases/download/v2.0.3/Setup-2.0.3-x64.exe
-sha512: WnYUfan+rumkDFcfxTrtxdnFgb0V/cXo44UF04vWjHd85b/pzEv46ZSEUd/HjOxKvC74v6FZw02RVMmrvx57Xw==
-releaseDate: '2026-12-23T04:01:50.364Z'
+  - url: https://github.com/cnorapp/cnorapp.github.io/releases/download/v2.0.4/Setup-2.0.4-x64.exe
+    sha512: jEviOWntmEPeuHJNIIm5/5Suw1JSjAuvo2RPGFdr9CSgihcTIJdN/yRc8hqdeHhfOA4sX53BmaT1ngvz2ChqKQ==
+    size: 26628057
+path: https://github.com/cnorapp/cnorapp.github.io/releases/download/v2.0.4/Setup-2.0.4-x64.exe
+sha512: jEviOWntmEPeuHJNIIm5/5Suw1JSjAuvo2RPGFdr9CSgihcTIJdN/yRc8hqdeHhfOA4sX53BmaT1ngvz2ChqKQ==
+releaseDate: '2026-12-23T17:15:58.818Z'

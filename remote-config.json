@@ -1,6 +1,7 @@
 {
   "enabled": true,
   "season": "christmas",
+  "seasonUntil": "2027-01-07T00:00:00+03:30",
   "minVersion": "2.0.3",
   "minBuild": 0,
   "testMinBuild": 0,
