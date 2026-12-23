@@ -2,6 +2,9 @@
   "enabled": true,
   "season": "christmas",
   "minVersion": "2.0.3",
+  "minBuild": 0,
+  "testMinBuild": 0,
+  "access": { "min": 1, "closed": false },
   "message": "",
   "vpsSignaling": {
     "enabled": true,
