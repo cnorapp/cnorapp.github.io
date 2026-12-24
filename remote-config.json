@@ -3,7 +3,7 @@
   "season": "christmas",
   "seasonUntil": "2027-01-07T00:00:00+03:30",
   "minVersion": "2.0.5",
-  "minBuild": 2,
+  "minBuild": 5,
   "testMinBuild": 0,
   "phoneMinBuild": 41,
   "access": { "min": 1, "closed": false },
