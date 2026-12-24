@@ -17,9 +17,28 @@
     "enabled": true,
     "minVersion": "2.0.5",
     "message": "",
-    "downloadUrl": "https://github.com/cnorapp/cnorapp.github.io/releases/download/android-2.0.5.44/CNor-2.0.5.apk"
+    "downloadUrl": "https://github.com/cnorapp/cnorapp.github.io/releases/download/android-2.0.5.45/CNor-2.0.5.apk"
   },
   "announcements": [
+    {
+      "id": "update-1405-10",
+      "date": {
+        "fa": "1405/10/03",
+        "en": "2026/12/24"
+      },
+      "title": {
+        "fa": "سی‌نور آپدیت شد 🎉",
+        "en": "CNor is updated 🎉"
+      },
+      "body": {
+        "fa": "این‌ها تازه به سی‌نور اضافه شدن:\n⚡ بهینه‌تر و سبک‌تر، با مصرف کمتر رم، پردازنده و گرافیک\n📱 نسخه‌ی اندروید روان‌تر شد و مشکل‌هاش رفع شد\n🎙️ ویس‌چت داخل اتاق\n🎬 پخش‌کننده‌ی اختصاصی خود سی‌نور\n🏠 چهار فضای تازه برای اتاق: مدرن، سینما، خونه و پشت‌بوم\n🌐 اگه اینترنت بین‌الملل قطع بشه، سی‌نور خودش به سرور داخل ایران وصل میشه\n🛠️ یه سری از باگ‌های گزارش‌شده هم رفع شد\n\nفعلا تمام قابلیت‌های سی‌نور رو رایگان نگه داشتیم، ولی برای اینکه رایگان بمونه به حمایت شما نیاز داریم.",
+        "en": "New in CNor:\n⚡ Lighter on memory, processor and graphics\n📱 A smoother Android app, problems fixed\n🎙️ Voice chat inside the room\n🎬 CNor's very own player\n🏠 Four new places for a room: modern, cinema, living room and rooftop\n🌐 If the international internet is cut off, CNor switches to a server in Iran by itself\n🛠️ Some of the bugs you reported are fixed too\n\nFor now we have kept every feature of CNor free, but for it to stay free we need your support."
+      },
+      "short": {
+        "fa": "سبک‌تر و کم‌مصرف‌تر، اندروید روان‌تر، ویس‌چت، پخش‌کننده‌ی اختصاصی و چهار فضای تازه برای اتاق. فعلا تمام قابلیت‌های سی‌نور رو رایگان نگه داشتیم، ولی برای اینکه رایگان بمونه به حمایت شما نیاز داریم.",
+        "en": "Lighter, a smoother Android app, voice chat, our own player and four new places for a room. For now every feature of CNor is free, but for it to stay free we need your support."
+      }
+    },
     {
       "id": "update-1405-08",
       "date": {
