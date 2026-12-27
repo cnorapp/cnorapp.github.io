@@ -471,5 +471,21 @@
 </footer>
 
 <script src="assets/js/app.min.js"></script>
+<script>
+// Inside Iran both files come from our own server there: quicker, cheaper, and still there when
+// the rest of the world is not. Only if it has them; everybody else keeps the links as they are.
+(function () {
+  var zone = '';
+  try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) {}
+  if (zone !== 'Asia/Tehran' && zone !== 'Iran') return;
+  [['dlBtn', 'CNor-Setup.exe'], ['dlBtnA', 'CNor.apk']].forEach(function (x) {
+    var link = document.getElementById(x[0]), near = 'https://cnor.5-57-35-249.sslip.io/s/' + x[1];
+    if (!link) return;
+    fetch(near, { method: 'HEAD', cache: 'no-store' }).then(function (r) {
+      if (r.ok) link.addEventListener('click', function () { link.href = near; });
+    }).catch(function () {});
+  });
+})();
+</script>
 </body>
 </html>
